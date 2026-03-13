@@ -1,0 +1,10 @@
+*.pkl
+__pycache__/
+.loancleaned.csv
+.streamlit/
+*.csv
+models/
+.env
+.pickle
+.ipynb_checkpoints/
+.DS_Store
